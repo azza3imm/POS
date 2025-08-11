@@ -1,0 +1,1 @@
+SOFYA POS - License: MIT-like for demo
